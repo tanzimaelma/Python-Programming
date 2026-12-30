@@ -1,0 +1,43 @@
+body{
+    /*background-color: rgb(219,219,219);*/
+    background-image: url("image/sea.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+p{
+    color: rgb(255, 0, 187);
+}
+
+h1{
+    color: red;
+    text-transform: lowercase;
+    text-align: center;
+    letter-spacing: 5px;
+    font-size: 45px;
+    text-shadow: 3px 3px 4px black;
+}
+
+.style1{
+    font-size: 30px;
+    color: chocolate;
+}
+
+.style2{
+    background-color: darkolivegreen;
+    color: black;
+}
+
+.text-for{
+    text-align: justify;
+    font-weight: 600;
+}
+
+#title1{
+    font-size: 30px;
+    color: rgb(45,53,4);
+}
+
+.img_style{
+    text-align: center;
+}
