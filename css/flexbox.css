@@ -4,14 +4,14 @@
 }
 
 body{
-    background-color: aquamarine;
+    background-color: rgb(164, 209, 194);
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 h1{
     font-size: 20px;
     color: brown;
-    margin-bottom: 5px;
+    margin-bottom: 50px;
 }
 
 .container{
